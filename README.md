@@ -73,7 +73,7 @@ We’re always ready to help you launch and grow.
 
 | Contact | Details |
 |---------|---------|
-| 📧 Email | [info@betcraft.info](mailto:info@betcraft.info) |
+| 📧 Email | [business@betcraft.info](mailto:business@betcraft.info) |
 | 📞 Phone | (+995) 511 28 21 29 (Georgia) |
 | 💬 WhatsApp | [+380 637 500 059](https://wa.me/380637500059) |
 | ✈️ Telegram | [@Davidvote](https://t.me/Davidvote) |
