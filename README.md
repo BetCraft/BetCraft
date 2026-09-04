@@ -95,5 +95,4 @@ We’re always ready to help you launch and grow.
 
 ## 📄 License
 
-© 2025–2026 BetCraft. All rights reserved.  
-Made with ❤️ by **TechPrimeGe** for the iGaming industry.
+© 2024–2026 BetCraft. All rights reserved
